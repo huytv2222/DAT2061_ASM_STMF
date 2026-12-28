@@ -1,0 +1,12 @@
+# Python, Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Power BI: file riêng của từng máy
+.pbi/
+
+# Hệ điều hành, trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,6 @@
+* text=auto
+*.csv -text
+*.geojson -text
+*.pdf binary
+*.pbix binary
+*.ipynb text eol=lf
